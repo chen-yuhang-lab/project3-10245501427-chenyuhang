@@ -26,7 +26,7 @@
 
 cifar10_project/
 
-├── data/                       #CIFAR-10数据集存放目录 (自动生成)
+├── data/                       #CIFAR-10数据集存放目录 (自动生成)（因为文件太大github不支持上传，所以这个文件夹没上传到github仓库中）
 
 ├── model.py                    #模型（3层CNN）网络结构定义
 
